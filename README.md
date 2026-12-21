@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/logo.png" width="160" alt="Trisport"></p>
 
 # Trisport MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sorigen-trisport-mcp-f126a3a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sorigen-trisport-mcp-f126a3a1)
+
 
 Connect **ChatGPT, Claude, Perplexity, Cursor, VS Code** or any MCP client to **[Trisport.ro](https://www.trisport.ro)** — a sports store in Romania for running, cycling, swimming, triathlon and outdoor.
 
